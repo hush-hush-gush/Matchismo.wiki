@@ -1,4 +1,4 @@
-##Required Tasks
+Required Tasks
 
 1. Your application this week is still required to play both the Set and Playing Card
 
