@@ -1,5 +1,6 @@
-Required Tasks
+## Required Tasks
 
+### Completed
 - Your application this week is still required to play both the Set and Playing Card
 
 matching games (in separate tabs) and must show the score and allow re-deals, but you
@@ -19,6 +20,10 @@ Graphics functions. You may not use images or attributed strings for Set cards. 
 drawings on the card must scale appropriately to the card’s bounds. You can use the
 
 PlayingCardView from the in-class demo to draw your Playing Card game cards.
+
+
+***
+### Not Completed
 
 - When a Set match is successfully chosen, the matching cards should now be removed
 
