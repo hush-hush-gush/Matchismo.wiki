@@ -1,10 +1,8 @@
 # Welcome to the Matchismo wiki!
 
-> Assignment IV:
+##Assignment IV: Graphical Set
 
-Graphical Set
-
-Objective
+###Objective
 
 You will use your knowledge of the card matching games from the past few weeks
 
@@ -20,7 +18,7 @@ properly.
 
 Be sure to check out the Hints section below!
 
-Materials
+###Materials
 
 • You can modify your existing Matchismo or you can start fresh, but you will almost
 
