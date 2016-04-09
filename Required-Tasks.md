@@ -1,6 +1,6 @@
 Required Tasks
 
-1. Your application this week is still required to play both the Set and Playing Card
+- Your application this week is still required to play both the Set and Playing Card
 
 matching games (in separate tabs) and must show the score and allow re-deals, but you
 
