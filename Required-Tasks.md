@@ -8,7 +8,7 @@ can remove the UI for showing the result of the last card choice as well as the 
 
 MVC added last week.
 
-2. Cards must have a “standard” look and feel (i.e. for Set, 1, 2 or 3 squiggles, diamonds
+- Cards must have a “standard” look and feel (i.e. for Set, 1, 2 or 3 squiggles, diamonds
 
 or ovals that are solid, striped or unfilled, and are either green, red or purple; for
 
@@ -20,21 +20,21 @@ drawings on the card must scale appropriately to the card’s bounds. You can us
 
 PlayingCardView from the in-class demo to draw your Playing Card game cards.
 
-3. When a Set match is successfully chosen, the matching cards should now be removed
+- When a Set match is successfully chosen, the matching cards should now be removed
 
 from the game (not just blanked out or grayed out, but removed from the UI entirely).
 
-4. As in a real game of Set, the user should start with 12 cards and then have the option
+- As in a real game of Set, the user should start with 12 cards and then have the option
 
 of requesting 3 more cards to be dealt at any time if he or she is unable to locate a
 
 Set. Do something sensible when there are no more cards in the deck.
 
-5. Use a flip transition to animate choosing cards in the Playing Card game (so that the
+- Use a flip transition to animate choosing cards in the Playing Card game (so that the
 
 cards look like they are being flipped over when chosen).
 
-6. The arrival and departure of cards must be animated and, as they come and go, you
+- The arrival and departure of cards must be animated and, as they come and go, you
 
 must automatically adjust the layout of the cards in your user-interface (i.e. their size
 
@@ -42,9 +42,9 @@ and position) to efficiently use the real estate on screen (i.e. don’t waste s
 
 make them all fit.
 
-7. Animate re-deals.
+- Animate re-deals.
 
-8. The game must work properly (and look good) in both Landscape and Portrait
+- The game must work properly (and look good) in both Landscape and Portrait
 
 orientations on both the iPhone 4 and the iPhone 5. Use Autolayout as much as
 
@@ -60,13 +60,13 @@ code). The bottom line of this task is that your MVCs’ Views should look good 
 
 reasonably-sized bounds rectangle.
 
-9. The movement of the elements inside your UI that occur in response to device
+- The movement of the elements inside your UI that occur in response to device
 
 rotation must be animated (Autolayout already animates any changes it makes for you,
 
 but any other layout changes that you do in code must be animated by you).
 
-10.Use a UIDynamicAnimator to allow the cards in either game to be gathered up into a
+- Use a UIDynamicAnimator to allow the cards in either game to be gathered up into a
 
 pile via a pinch gesture. Once gathered, the stack of gathered cards must be able to
 
