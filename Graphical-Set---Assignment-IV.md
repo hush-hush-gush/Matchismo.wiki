@@ -1,8 +1,6 @@
 # Welcome to the Matchismo wiki!
 
-
-***
-Assignment IV:
+> Assignment IV:
 
 Graphical Set
 
