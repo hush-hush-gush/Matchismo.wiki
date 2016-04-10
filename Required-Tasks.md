@@ -29,6 +29,8 @@ PlayingCardView from the in-class demo to draw your Playing Card game cards.
 
 from the game (not just blanked out or grayed out, but removed from the UI entirely).
 
+> PlayingCardView and SetCardView UIView classes will go into the foreground and fly off the screen in the bottom left corner.  To do this I will call a method in the aforementioned classes that animates their new origin within 1 second.  Options will include an ease-in-ease-out and no user interaction.
+
 - As in a real game of Set, the user should start with 12 cards and then have the option
 
 of requesting 3 more cards to be dealt at any time if he or she is unable to locate a
