@@ -29,7 +29,7 @@ PlayingCardView from the in-class demo to draw your Playing Card game cards.
 
 from the game (not just blanked out or grayed out, but removed from the UI entirely).
 
-> PlayingCardView and SetCardView UIView classes will go into the foreground and fly off the screen in the bottom left corner.  To do this I will call a method in the aforementioned classes that animates their new origin within 1 second.  Options will include an ease-in-ease-out and no user interaction.
+> PlayingCardView and SetCardView UIView classes will go into the foreground and fly off the screen in the top left corner.  To do this I will call a method in the view controller that animates their new origin within 1 second to the top left corner.  Options will include an ease-in-ease-out and no user interaction.  Think about calling a block animation and using weakSelf to call a second method to remove the views from the superview.
 
 - As in a real game of Set, the user should start with 12 cards and then have the option
 
