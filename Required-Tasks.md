@@ -31,6 +31,8 @@ from the game (not just blanked out or grayed out, but removed from the UI entir
 
 > PlayingCardView and SetCardView UIView classes will go into the foreground and fly off the screen in the top left corner.  To do this I will call a method in the view controller that animates their new origin within 1 second to the top left corner.  Options will include an ease-in-ease-out and no user interaction.  Think about calling a block animation and using weakSelf to call a second method to remove the views from the superview.
 
+> Update the max_card_selection branch by fixing some problems with the Set Card Game that are lingering.  Issues to fix are: 1) Cards are not removed from view or chosenCards when match occurs, 2) more than 3 cards can be selected.
+
 - As in a real game of Set, the user should start with 12 cards and then have the option
 
 of requesting 3 more cards to be dealt at any time if he or she is unable to locate a
