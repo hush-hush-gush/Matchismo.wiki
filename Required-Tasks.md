@@ -33,7 +33,9 @@ from the game (not just blanked out or grayed out, but removed from the UI entir
 
 > Update the max_card_selection branch by fixing some problems with the Set Card Game that are lingering.  Issues to fix are: 1) Cards are not removed from view or chosenCards when match occurs, 2) more than 3 cards can be selected.
 
-> 1) update the setter for self.match (setMatch:) in MatchingGame.
+> 1) update the setter for self.match (setMatch:) in MatchingGame. DONE
+
+> 2) problem with cardViews setting their own "selected" variable to animate the selection being detached from SetCardGame's matching and choosing of cards.  MVC viable solution needed.
 
 - As in a real game of Set, the user should start with 12 cards and then have the option
 
