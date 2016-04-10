@@ -35,7 +35,7 @@ from the game (not just blanked out or grayed out, but removed from the UI entir
 
 > 1) update the setter for self.match (setMatch:) in MatchingGame. Updated SetCardGame to more reliably update card status in a match and nonmatch situation by adding setMatch: method in MatchingGame. DONE
 
-> 2) problem with cardViews setting their own "selected" variable to animate the selection being detached from SetCardGame's matching and choosing of cards.  MVC viable solution needed.
+> 2) problem with cardViews setting their own "selected" variable to animate the selection being detached from SetCardGame's matching and choosing of cards.  MVC viable solution needed.  The problem arises when the cardGame finally has 3 cards selected.  Either a match occurs or a match doesnt, but the code tries to match the cards.  No problems when a match occurs.  When a match does not happen, we are left with three cards that are set as isChosen = NO but the cardView does not know this.  It still thinks the card is chosen.  So far my ideas for updating within the "UpdateUI" method haven't worked because you cannot just update every card to its chosen status because we have multiple cards being chosen before a match.  Maybe there is a flag of sorts in the cardGame code that can represent status between a match.
 
 - As in a real game of Set, the user should start with 12 cards and then have the option
 
